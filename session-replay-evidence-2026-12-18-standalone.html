@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Session Replay Improvements — Verified Dec 18, 2026</title>
+  <title>Session Replay Improvements (Verified Dec 18, 2026)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -439,9 +439,9 @@
     <div class="delta-banner">
       <h2>What Changed Since Dec 15</h2>
       <ul class="delta-list">
-        <li><strong>Closed stale ticket:</strong> Marked <strong>APP-178374</strong> (long clips failing) as <em>Won't Do</em> — couldn't reproduce across 3 retries.</li>
-        <li><strong>Moved to Quick Wins (A9):</strong> <strong>APP-180388</strong> (2h/3h timeout) is a 5-min dropdown edit — server already supports it.</li>
-        <li><strong>Fixed wrong root cause:</strong> <strong>APP-180378 (A2)</strong> — 5s filter already works in Library; short replays leak on Visitor/Account/Page tabs.</li>
+        <li><strong>Closed stale ticket:</strong> Marked <strong>APP-178374</strong> (long clips failing) as <em>Won't Do</em>. Could not reproduce across 3 retries.</li>
+        <li><strong>Moved to Quick Wins (A9):</strong> <strong>APP-180388</strong> (2h/3h timeout) is a 5-min dropdown edit, since the server already supports it.</li>
+        <li><strong>Fixed wrong root cause:</strong> <strong>APP-180378 (A2)</strong>: the 5s filter already works in Library, while short replays leak on Visitor/Account/Page tabs.</li>
         <li><strong>Escalated Dec 17:</strong> <strong>APP-180384 (B2, Geotab audit log)</strong> now has live support ticket <strong>OPS-48887</strong>.</li>
         <li><strong>Already shipped:</strong> Batch 2 library updates, <strong>APP-180032</strong> (missing recordings), and <strong>Canvas v1.1</strong> is 94% done.</li>
         <li><strong>Your action today:</strong> <strong>Maddy Snyder</strong> needs 1 combined doc review (<strong>APP-177617 + APP-180614</strong>), and verify <strong>APP-178110/111</strong> code merge.</li>
@@ -475,7 +475,7 @@
     <!-- SECTION A: QUICK WINS -->
     <section id="sec-a">
       <h2 class="sec-title">A · Quick wins</h2>
-      <p class="sec-sub">9 small, mostly UI improvements — all ticketed under APP-177563.</p>
+      <p class="sec-sub">9 small, mostly UI improvements, all ticketed under APP-177563.</p>
 
       <div class="card-list">
 
@@ -514,7 +514,7 @@
             <div>
               <ul class="points">
                 <li><strong>Problem:</strong> Customers still see tiny &lt;5s replays flooding their list.</li>
-                <li><strong>Real cause:</strong> Main Library already hides them by default — they leak on <strong>Visitor, Account, Page &amp; Feature tabs</strong>, and there's no clear pill showing when it's turned off.</li>
+                <li><strong>Real cause:</strong> Main Library already hides them by default. They leak on <strong>Visitor, Account, Page &amp; Feature tabs</strong>, and there's no clear pill showing when it's turned off.</li>
                 <li><strong>Asked by:</strong> Christine Glick &amp; Austin Louthan (Dec 11) · <strong>Customer:</strong> SiteOne.</li>
               </ul>
               <div class="links-row"><a href="https://pendo.slack.com/archives/C05QG553VKL/p1797002623569709" target="_blank">Slack: #session-replay-gtm-questions</a></div>
@@ -562,7 +562,7 @@
               <ul class="points">
                 <li><strong>Problem:</strong> While watching a live user, any open network request snaps shut whenever new activity arrives.</li>
                 <li><strong>Asked by:</strong> Austin Louthan (Oct 2) · <strong>Customer:</strong> Internal live-replay testing.</li>
-                <li><strong>Status:</strong> Confirmed 1-file UI fix — timely now that Live Replays are launching.</li>
+                <li><strong>Status:</strong> Confirmed 1-file UI fix. Timely now that Live Replays are launching.</li>
               </ul>
               <div class="links-row">
                 <a href="https://pendo-io.atlassian.net/browse/APP-171902" target="_blank">Jira APP-171902</a>
@@ -591,7 +591,7 @@
               </ul>
               <div class="links-row"><a href="https://github.com/pendo-io/frontend/pull/10602" target="_blank">GitHub PR #10602 (Merged Dec 15)</a></div>
             </div>
-            <div class="shot-col"><div class="no-shot-box">No Slack screenshot — internal follow-up from PR #10602.</div></div>
+            <div class="shot-col"><div class="no-shot-box">No Slack screenshot (internal follow-up from PR #10602).</div></div>
           </div>
         </article>
 
@@ -654,7 +654,7 @@
           <div class="item-body">
             <div>
               <ul class="points">
-                <li><strong>Problem:</strong> Replay scoring only checks an event's first Product Area, missing any others — blocks multi-area launch.</li>
+                <li><strong>Problem:</strong> Replay scoring only checks an event's first Product Area, missing any others and blocking multi-area launch.</li>
                 <li><strong>Asked by:</strong> Joyce Oh (Dec 10) · <strong>Initiative:</strong> Multi Product Area launch.</li>
                 <li><strong>Status:</strong> Confirmed still open in code; small, clean fix.</li>
               </ul>
@@ -678,7 +678,7 @@
               <ul class="points">
                 <li><strong>Problem:</strong> Timeout menu jumps straight from 1 hour to 4 hours.</li>
                 <li><strong>Asked by:</strong> Austin Louthan (Dec 1 digest) · <strong>Customer:</strong> American Express.</li>
-                <li><strong>Status:</strong> Moved from Section B — server already supports any duration up to 24h; just add 2 menu options.</li>
+                <li><strong>Status:</strong> Moved from Section B. Server already supports any duration up to 24h; just add 2 menu options.</li>
               </ul>
               <div class="links-row"><a href="https://pendo.slack.com/archives/C0AL53PLMDF/p1796133883956749" target="_blank">Slack: #austin-test-public</a></div>
             </div>
@@ -692,7 +692,7 @@
     <!-- SECTION B: WORTH HAVING -->
     <section id="sec-b">
       <h2 class="sec-title">B · Worth having</h2>
-      <p class="sec-sub">7 medium improvements needing both UI and server work — all under APP-177563.</p>
+      <p class="sec-sub">7 medium improvements needing both UI and server work, all under APP-177563.</p>
 
       <div class="card-list">
 
@@ -912,7 +912,7 @@
               <ul class="points">
                 <li><strong>Ask:</strong> Let support tap a button to show a brief dot on the customer's screen ("click here").</li>
                 <li><strong>Who / Customer:</strong> Austin Louthan · Live replay beta customer.</li>
-                <li><strong>Status:</strong> Open — Austin prefers a simple fading dot over sending full Guides.</li>
+                <li><strong>Status:</strong> Open. Austin prefers a simple fading dot over sending full Guides.</li>
               </ul>
               <div class="links-row"><a href="https://pendo.slack.com/archives/C0C9D3DH2ER/p1796056188278939" target="_blank">Slack thread</a></div>
             </div>
@@ -1008,7 +1008,7 @@
               <ul class="points">
                 <li><strong>Ask:</strong> Extension apps trigger fake U-turns when only the scroll position or URL tags change (69 of 90 sampled).</li>
                 <li><strong>Who:</strong> Austin Louthan &amp; Allen Ivy (Dec 7).</li>
-                <li><strong>Status:</strong> Still unassigned in Define; Austin's Confluence PRD went live Dec 14 — ready for an owner.</li>
+                <li><strong>Status:</strong> Still unassigned in Define. Austin's Confluence PRD went live Dec 14 and is ready for an owner.</li>
               </ul>
               <div class="links-row">
                 <a href="https://pendo-io.atlassian.net/browse/APP-179402" target="_blank">APP-179402</a>
@@ -1061,7 +1061,7 @@
           </div>
           <ul class="points">
             <li>Maddy Snyder tagged you <strong>today (Dec 18)</strong> to review one combined doc covering unsaved filters + column header filters.</li>
-            <li>Also check <strong>APP-178110 &amp; APP-178111</strong> (bulk select/playlist) — marked Resolved in Jira, but their code branches aren't merged to main yet.</li>
+            <li>Also check <strong>APP-178110 &amp; APP-178111</strong> (bulk select/playlist): marked Resolved in Jira, but their code branches aren't merged to main yet.</li>
           </ul>
         </article>
 
@@ -1129,7 +1129,7 @@
               <td class="col-thread"><a href="https://pendo.slack.com/archives/C08V9KU0532/p1797267132718379" target="_blank">#ZC SiteOne</a><br/><small>APP-180377</small></td>
               <td class="col-poc">Christine Glick &amp; Austin Louthan</td>
               <td class="col-reply">
-                <div class="reply-box">Hey @Christine Glick @Austin Louthan — we can quickly add a "1 of N tabs" badge on each Replay Library row so SiteOne immediately sees when short clips belong to one session. If that looks like a good first step, we can go ahead and build APP-180377!</div>
+                <div class="reply-box">Hey @Christine Glick @Austin Louthan, we can quickly add a "1 of N tabs" badge on each Replay Library row so SiteOne immediately sees when short clips belong to one session. If that looks like a good first step, we can go ahead and build APP-180377!</div>
                 <button class="copy-btn" onclick="copyReply(this)">Copy reply</button>
               </td>
             </tr>
@@ -1139,7 +1139,7 @@
               <td class="col-thread"><a href="https://pendo.slack.com/archives/C05QG553VKL/p1797002623569709" target="_blank">#session-replay-gtm-questions</a><br/><small>APP-180378</small></td>
               <td class="col-poc">Christine Glick &amp; Austin Louthan</td>
               <td class="col-reply">
-                <div class="reply-box">Hey @Austin Louthan @Christine Glick — we checked why &lt;5s replays showed up: the 5s filter already defaults ON in the main Library, but Visitor/Account/Page/Feature tabs don't use it, and there's no label when it's turned off. We can apply it everywhere and add a clear indicator. If that sounds good, we'll pick up APP-180378!</div>
+                <div class="reply-box">Hey @Austin Louthan @Christine Glick, we checked why &lt;5s replays showed up: the 5s filter already defaults ON in the main Library, but Visitor/Account/Page/Feature tabs don't use it, and there's no label when it's turned off. We can apply it everywhere and add a clear indicator. If that sounds good, we'll pick up APP-180378!</div>
                 <button class="copy-btn" onclick="copyReply(this)">Copy reply</button>
               </td>
             </tr>
@@ -1149,7 +1149,7 @@
               <td class="col-thread"><a href="https://pendo.slack.com/archives/C99E037E3/p1792768714395289" target="_blank">Support Thread</a><br/><small>APP-174146</small></td>
               <td class="col-poc">Isaac Martinez, Shir Inbal &amp; Austin Louthan</td>
               <td class="col-reply">
-                <div class="reply-box">Hey @Isaac Martinez @Austin Louthan @Shir Inbal — we can add the "Ignore as rage click" option on mobile event logs so Agile Frameworks can hide false form-tap rage clicks right away. Good with us picking up APP-174146 now?</div>
+                <div class="reply-box">Hey @Isaac Martinez @Austin Louthan @Shir Inbal, we can add the "Ignore as rage click" option on mobile event logs so Agile Frameworks can hide false form-tap rage clicks right away. Good with us picking up APP-174146 now?</div>
                 <button class="copy-btn" onclick="copyReply(this)">Copy reply</button>
               </td>
             </tr>
@@ -1159,7 +1159,7 @@
               <td class="col-thread"><a href="https://pendo.slack.com/archives/C08BLNH5V7D/p1790948460115619" target="_blank">Live Replay Thread</a><br/><small>APP-171902</small></td>
               <td class="col-poc">Austin Louthan</td>
               <td class="col-reply">
-                <div class="reply-box">Hey @Austin Louthan — found the quick fix for network rows snapping shut during Live Replay. Since Live Replays are launching now, good with us knocking out APP-171902?</div>
+                <div class="reply-box">Hey @Austin Louthan, found the quick fix for network rows snapping shut during Live Replay. Since Live Replays are launching now, good with us knocking out APP-171902?</div>
                 <button class="copy-btn" onclick="copyReply(this)">Copy reply</button>
               </td>
             </tr>
@@ -1169,7 +1169,7 @@
               <td class="col-thread"><a href="https://pendo.slack.com/archives/C0AL53PLMDF/p1796133883956749" target="_blank">#austin-test-public</a><br/><small>APP-180380</small></td>
               <td class="col-poc">Austin Louthan</td>
               <td class="col-reply">
-                <div class="reply-box">Hey @Austin Louthan — for SonicWall &amp; GBT wanting to export dev logs, the data is already loaded in the player, so we can add a simple 1-click Download button (network HAR + console JSON) with no server changes. If you like this approach, we can build APP-180380!</div>
+                <div class="reply-box">Hey @Austin Louthan, for SonicWall &amp; GBT wanting to export dev logs, the data is already loaded in the player, so we can add a simple 1-click Download button (network HAR + console JSON) with no server changes. If you like this approach, we can build APP-180380!</div>
                 <button class="copy-btn" onclick="copyReply(this)">Copy reply</button>
               </td>
             </tr>
@@ -1179,7 +1179,7 @@
               <td class="col-thread"><a href="https://pendo.slack.com/archives/C0CAV3VJK5J/p1797017169556649" target="_blank">#ask-hork</a><br/><small>APP-180381</small></td>
               <td class="col-poc">Ray Young &amp; Austin Louthan</td>
               <td class="col-reply">
-                <div class="reply-box">Hey @Ray Young (cc @Austin Louthan) — glad APP-180032 is fixed! To stop Event filters from silently hiding results during Visitor Search, we can show a clear notice + 1-click "Clear event filter" button next to the search box. If that looks helpful, we'll ship APP-180381!</div>
+                <div class="reply-box">Hey @Ray Young (cc @Austin Louthan), glad APP-180032 is fixed! To stop Event filters from silently hiding results during Visitor Search, we can show a clear notice + 1-click "Clear event filter" button next to the search box. If that looks helpful, we'll ship APP-180381!</div>
                 <button class="copy-btn" onclick="copyReply(this)">Copy reply</button>
               </td>
             </tr>
@@ -1189,7 +1189,7 @@
               <td class="col-thread"><a href="https://pendo-io.atlassian.net/browse/APP-179956" target="_blank">Jira APP-179956</a><br/><small>APP-180382</small></td>
               <td class="col-poc">Joyce Oh</td>
               <td class="col-reply">
-                <div class="reply-box">Hey @Joyce Oh — we split out the Session Replay scoring piece of APP-179956 into APP-180382 and can fix it quickly so it doesn't hold up the multi Product Area launch. Good with us taking that part?</div>
+                <div class="reply-box">Hey @Joyce Oh, we split out the Session Replay scoring piece of APP-179956 into APP-180382 and can fix it quickly so it doesn't hold up the multi Product Area launch. Good with us taking that part?</div>
                 <button class="copy-btn" onclick="copyReply(this)">Copy reply</button>
               </td>
             </tr>
@@ -1199,7 +1199,7 @@
               <td class="col-thread"><a href="https://pendo.slack.com/archives/C0AL53PLMDF/p1796133883956749" target="_blank">#austin-test-public</a><br/><small>APP-180388</small></td>
               <td class="col-poc">Austin Louthan</td>
               <td class="col-reply">
-                <div class="reply-box">Hey @Austin Louthan — good news on American Express asking for a timeout between 1h and 4h: our server already allows up to 24h, so adding "2 hours" and "3 hours" to the dropdown is a 5-min UI change! Good to ship APP-180388?</div>
+                <div class="reply-box">Hey @Austin Louthan, good news on American Express asking for a timeout between 1h and 4h: our server already allows up to 24h, so adding "2 hours" and "3 hours" to the dropdown is a 5-min UI change! Good to ship APP-180388?</div>
                 <button class="copy-btn" onclick="copyReply(this)">Copy reply</button>
               </td>
             </tr>
@@ -1209,7 +1209,7 @@
               <td class="col-thread"><a href="https://pendo.slack.com/archives/C0AL53PLMDF/p1797257360215299" target="_blank">#austin-test-public</a><br/><small>APP-180383</small></td>
               <td class="col-poc">Austin Louthan</td>
               <td class="col-reply">
-                <div class="reply-box">Hey @Austin Louthan — saw Clarivate &amp; Westfield (4 accounts now) asking to filter by errors and see error counts in the Library. We can scope adding an "Has errors" filter + Error Count column in the table. If you like that direction, we'll refine APP-180383 and build it!</div>
+                <div class="reply-box">Hey @Austin Louthan, saw Clarivate &amp; Westfield (4 accounts now) asking to filter by errors and see error counts in the Library. We can scope adding an "Has errors" filter + Error Count column in the table. If you like that direction, we'll refine APP-180383 and build it!</div>
                 <button class="copy-btn" onclick="copyReply(this)">Copy reply</button>
               </td>
             </tr>
@@ -1219,7 +1219,7 @@
               <td class="col-thread"><a href="https://pendo.slack.com/archives/C05D4SJ4N6M/p1797280005347819" target="_blank">#session-replay-engineering</a><br/><small>APP-180384 · OPS-48887</small></td>
               <td class="col-poc">Hanny Kishawi &amp; Austin Louthan</td>
               <td class="col-reply">
-                <div class="reply-box">Hey @Hanny Kishawi @Austin Louthan — saw Geotab escalated into OPS-48887 (after Tealium too). We can build a simple self-serve Audit Log export showing who watched or shared replays so Support doesn't have to file manual OPS tickets. If that sounds right, we'll size APP-180384 and start!</div>
+                <div class="reply-box">Hey @Hanny Kishawi @Austin Louthan, saw Geotab escalated into OPS-48887 (after Tealium too). We can build a simple self-serve Audit Log export showing who watched or shared replays so Support doesn't have to file manual OPS tickets. If that sounds right, we'll size APP-180384 and start!</div>
                 <button class="copy-btn" onclick="copyReply(this)">Copy reply</button>
               </td>
             </tr>
@@ -1229,7 +1229,7 @@
               <td class="col-thread"><a href="https://pendo.slack.com/archives/C0AL53PLMDF/p1797257360215299" target="_blank">#austin-test-public</a><br/><small>APP-180385</small></td>
               <td class="col-poc">Austin Louthan</td>
               <td class="col-reply">
-                <div class="reply-box">Hey @Austin Louthan — for Novo Nordisk &amp; Tealium wanting to copy masking rules across apps, we can add a clean "Copy to another app" button inside Replay Privacy Settings with a confirmation preview. If you like this UX, we can pick up APP-180385!</div>
+                <div class="reply-box">Hey @Austin Louthan, for Novo Nordisk &amp; Tealium wanting to copy masking rules across apps, we can add a clean "Copy to another app" button inside Replay Privacy Settings with a confirmation preview. If you like this UX, we can pick up APP-180385!</div>
                 <button class="copy-btn" onclick="copyReply(this)">Copy reply</button>
               </td>
             </tr>
@@ -1239,7 +1239,7 @@
               <td class="col-thread"><a href="https://pendo.slack.com/archives/C0AL53PLMDF/p1796738632361759" target="_blank">#austin-test-public</a><br/><small>APP-180386</small></td>
               <td class="col-poc">Austin Louthan</td>
               <td class="col-reply">
-                <div class="reply-box">Hey @Austin Louthan — noticed custom Jira templates hit trend status (4 accounts including RideCo). We can add a simple template box in Settings (with replay link, visitor, steps, errors) that pre-fills the Create Issue popup. Good with us scoping APP-180386?</div>
+                <div class="reply-box">Hey @Austin Louthan, noticed custom Jira templates hit trend status (4 accounts including RideCo). We can add a simple template box in Settings (with replay link, visitor, steps, errors) that pre-fills the Create Issue popup. Good with us scoping APP-180386?</div>
                 <button class="copy-btn" onclick="copyReply(this)">Copy reply</button>
               </td>
             </tr>
@@ -1249,7 +1249,7 @@
               <td class="col-thread"><a href="https://pendo.slack.com/archives/C0C9D3DH2ER/p1796766980216559" target="_blank">#team-alpha-session-replay</a><br/><small>APP-180387</small></td>
               <td class="col-poc">Harsh Kumar &amp; Austin Louthan</td>
               <td class="col-reply">
-                <div class="reply-box">Hey @Harsh Kumar @Austin Louthan — found why live clips cut off a couple seconds early (a 2s buffer + frozen timestamp when the save popup opens). We can keep the end time live up to save — good with us shipping APP-180387?</div>
+                <div class="reply-box">Hey @Harsh Kumar @Austin Louthan, found why live clips cut off a couple seconds early (a 2s buffer + frozen timestamp when the save popup opens). We can keep the end time live up to save. Good with us shipping APP-180387?</div>
                 <button class="copy-btn" onclick="copyReply(this)">Copy reply</button>
               </td>
             </tr>
@@ -1259,7 +1259,7 @@
               <td class="col-thread"><a href="https://pendo.slack.com/archives/C05D4SJ4N6M/p1793649802341189" target="_blank">#session-replay-engineering</a><br/><small>APP-180389</small></td>
               <td class="col-poc">Alex Newton, Ben Davis &amp; Austin Louthan</td>
               <td class="col-reply">
-                <div class="reply-box">Hey @Alex Newton @Ben Davis @Austin Louthan — following up on Central Reach &amp; Tealium: we can build an Admin "All Clips" screen showing creator emails across apps, with CSV export and bulk delete so Support never has to run manual pulls again. If that scope works, we'll move forward with APP-180389!</div>
+                <div class="reply-box">Hey @Alex Newton @Ben Davis @Austin Louthan, following up on Central Reach &amp; Tealium: we can build an Admin "All Clips" screen showing creator emails across apps, with CSV export and bulk delete so Support never has to run manual pulls again. If that scope works, we'll move forward with APP-180389!</div>
                 <button class="copy-btn" onclick="copyReply(this)">Copy reply</button>
               </td>
             </tr>
@@ -1269,7 +1269,7 @@
               <td class="col-thread"><a href="https://pendo.slack.com/archives/C05D4SJ4N6M/p1795414829065679" target="_blank">#session-replay-engineering</a><br/><small>APP-180390</small></td>
               <td class="col-poc">Lakhan Shrivastav &amp; Udi Levin</td>
               <td class="col-reply">
-                <div class="reply-box">Hey @Lakhan Shrivastav @Udi Levin — saw you already wrote a test for skipping missing middle hourly chunks instead of throwing an error! We logged APP-180390 — good with us picking this up and merging it?</div>
+                <div class="reply-box">Hey @Lakhan Shrivastav @Udi Levin, saw you already wrote a test for skipping missing middle hourly chunks instead of throwing an error! We logged APP-180390. Good with us picking this up and merging it?</div>
                 <button class="copy-btn" onclick="copyReply(this)">Copy reply</button>
               </td>
             </tr>
@@ -1279,7 +1279,7 @@
               <td class="col-thread"><a href="https://pendo.slack.com/archives/C0C9D3DH2ER/p1796056188278939" target="_blank">#team-alpha-session-replay</a><br/><small>No ticket yet</small></td>
               <td class="col-poc">Austin Louthan</td>
               <td class="col-reply">
-                <div class="reply-box">Hey @Austin Louthan — circling back on your fading pointer idea for Live Replay: we can build a tiny "highlight dot" that fades after a few seconds (no heavy live cursor). If you like that idea, we'll create a ticket and prototype it!</div>
+                <div class="reply-box">Hey @Austin Louthan, circling back on your fading pointer idea for Live Replay: we can build a tiny "highlight dot" that fades after a few seconds (no heavy live cursor). If you like that idea, we'll create a ticket and prototype it!</div>
                 <button class="copy-btn" onclick="copyReply(this)">Copy reply</button>
               </td>
             </tr>
@@ -1289,7 +1289,7 @@
               <td class="col-thread"><a href="https://pendo.slack.com/archives/C05D4SJ4N6M/p1796656901620039" target="_blank">#session-replay-engineering</a><br/><small>APP-179402</small></td>
               <td class="col-poc">Austin Louthan &amp; Allen Ivy</td>
               <td class="col-reply">
-                <div class="reply-box">Hey @Austin Louthan @Allen Ivy — saw your Dec 14 PRD for reducing fake U-turns on extension apps (APP-179402 is still unassigned). We can take this on — if you're happy with the PRD scope, we'll spin up the dev tickets and start!</div>
+                <div class="reply-box">Hey @Austin Louthan @Allen Ivy, saw your Dec 14 PRD for reducing fake U-turns on extension apps (APP-179402 is still unassigned). We can take this on. If you're happy with the PRD scope, we'll spin up the dev tickets and start!</div>
                 <button class="copy-btn" onclick="copyReply(this)">Copy reply</button>
               </td>
             </tr>
